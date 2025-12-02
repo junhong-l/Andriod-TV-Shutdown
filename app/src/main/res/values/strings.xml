@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">电视控制</string>
+    <string name="shutdown">关机</string>
+    <string name="restart">重启</string>
+    <string name="usage_time">使用时间</string>
+    <string name="confirm_shutdown">确定要关机吗？</string>
+    <string name="confirm_restart">确定要重启吗？</string>
+    <string name="confirm">确定</string>
+    <string name="cancel">取消</string>
+    <string name="usage_time_format">设备已运行: %1$d天 %2$d小时 %3$d分钟 %4$d秒</string>
+    <string name="no_permission">需要系统权限，请确保应用已获得ROOT权限或系统签名</string>
+    <string name="executing">正在执行...</string>
+    <string name="permission_required">需要权限</string>
+    <string name="permission_options">关机/重启功能需要以下任一权限:\n\n1. 设备所有者 (推荐)\n2. 系统应用签名\n3. ROOT权限\n\n点击下方按钮可设置设备管理员</string>
+    <string name="open_device_admin">设备管理设置</string>
+    <string name="device_admin_description">用于控制电视关机和重启</string>
+</resources>
